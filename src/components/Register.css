@@ -1,0 +1,83 @@
+.dark-select .ant-select-selector {
+  background-color: rgba(51, 65, 85, 0.5) !important;
+  border-color: #475569 !important;
+  color: white !important;
+}
+
+.dark-select .ant-select-selection-placeholder {
+  color: #9ca3af !important;
+}
+
+.dark-select .ant-select-arrow {
+  color: #22d3ee !important;
+}
+
+.dark-select:hover .ant-select-selector {
+  border-color: #22d3ee !important;
+}
+
+.dark-select.ant-select-focused .ant-select-selector {
+  border-color: #22d3ee !important;
+  box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.2) !important;
+}
+
+.ant-input-affix-wrapper {
+  background-color: rgba(51, 65, 85, 0.5) !important;
+  border-color: #475569 !important;
+}
+
+.ant-input-affix-wrapper input {
+  background-color: transparent !important;
+  color: white !important;
+}
+
+.ant-input-affix-wrapper input::placeholder {
+  color: #9ca3af !important;
+}
+
+.ant-input-affix-wrapper:hover {
+  border-color: #22d3ee !important;
+}
+
+.ant-input-affix-wrapper-focused {
+  border-color: #22d3ee !important;
+  box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.2) !important;
+}
+
+.ant-input-password-icon {
+  color: #22d3ee !important;
+}
+
+.ant-form-item-explain-error {
+  color: #f87171 !important;
+}
+
+.ant-form-item-explain-success {
+  color: #34d399 !important;
+}
+
+.ant-card {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%) !important;
+}
+
+.ant-select-dropdown {
+  background-color: #1e293b !important;
+  border: 1px solid #334155 !important;
+}
+
+.ant-select-item {
+  color: #e2e8f0 !important;
+}
+
+.ant-select-item-option-selected {
+  background-color: rgba(34, 211, 238, 0.2) !important;
+  color: #22d3ee !important;
+}
+
+.ant-select-item-option-active {
+  background-color: rgba(34, 211, 238, 0.1) !important;
+}
+
+.ant-spin-dot-item {
+  background-color: #22d3ee !important;
+}
